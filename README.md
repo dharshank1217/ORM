@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 29-11-2026
+## Date: 01-10-2026
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Vehicle Service Database platform using Object Relational Mapping(ORM).
